@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirror Brain - Journal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page-container">
+        <header class="category-header">
+            <a href="home.html" class="back-button">&larr; Back to Home</a>
+            <h1 id="category-title">Journal</h1>
+        </header>
+
+        <main>
+            <section id="entry-form-section">
+                <form id="entry-form">
+                    <textarea id="entry-content" placeholder="Write your entry here..." required></textarea>
+                    <button type="submit">Save Entry</button>
+                </form>
+            </section>
+
+            <hr>
+
+            <section id="entries-list-section">
+                <h2>Previous Entries</h2>
+                <div id="entries-list">
+                    </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirror Brain - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page-container">
+        <header>
+            <h1>Welcome to Mirror Brain</h1>
+            <p>What's on your mind today?</p>
+        </header>
+
+        <main>
+            <section id="categories">
+                <a href="category.html?category=Dreams" class="category-card">
+                    <h3>Dreams</h3>
+                    <p>Log your aspirations and nightly visions.</p>
+                </a>
+                <a href="category.html?category=Thoughts" class="category-card">
+                    <h3>Thoughts</h3>
+                    <p>Capture fleeting ideas and daily reflections.</p>
+                </a>
+                <a href="category.html?category=Hard" class="category-card">
+                    <h3>Hard</h3>
+                    <p>Document challenges and moments of difficulty.</p>
+                </a>
+                <a href="category.html?category=Practical" class="category-card">
+                    <h3>Practical</h3>
+                    <p>Note down plans, tasks, and useful information.</p>
+                </a>
+                <a href="category.html?category=Learnings" class="category-card">
+                    <h3>What Did You Learn</h3>
+                    <p>Record new knowledge and insights.</p>
+                </a>
+            </section>
+
+            <hr>
+
+            <section id="charts-section">
+                <h2>Your Progress</h2>
+                <div class="charts-container">
+                    <div class="chart-wrapper">
+                        <h3>Entries per Category</h3>
+                        <canvas id="category-chart"></canvas>
+                    </div>
+                    <div class="chart-wrapper">
+                        <h3>Journaling Frequency</h3>
+                        <canvas id="frequency-chart"></canvas>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

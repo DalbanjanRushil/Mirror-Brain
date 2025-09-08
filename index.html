@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirror Brain - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> </head>
+<body>
+
+    <div id="loader">
+        <h1 class="loader-title">Mirror Brain</h1>
+    </div>
+
+    <div id="login-page" class="hidden">
+        <div class="login-container">
+            <div class="login-header">
+                <h2>Mirror Brain</h2>
+                <p>Reflect. Understand. Grow.</p>
+            </div>
+            <form id="login-form">
+                <div class="input-group">
+                    <label for="password">Enter Access Code</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="password" placeholder="••••••••" required>
+                        <span id="toggle-password">SHOW</span>
+                    </div>
+                </div>
+                <button type="submit">Unlock</button>
+                <p id="error-message" class="hidden">Incorrect password. Please try again.</p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
